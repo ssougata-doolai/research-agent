@@ -1,0 +1,11 @@
+Summarize the following text in under {max_words} words.
+Focus specifically on: {topic}
+
+Text:
+{text}
+
+Instructions:
+- Write a clear, factual summary using bullet points for key findings
+- Preserve important numbers, dates, and named entities
+- Do not add any information that is not present in the source text
+- Do not editorialize or add opinions

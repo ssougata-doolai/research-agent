@@ -1,0 +1,65 @@
+# ── Environment & secrets ─────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Python ────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual environment ───────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+
+# ── Testing & coverage ────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+*.coveragerc
+
+# ── Vector DB / Memory store ──────────────────────────────
+chroma_store/
+*.sqlite3
+*.db
+
+# ── Generated outputs ─────────────────────────────────────
+outputs/*.md
+outputs/*.pdf
+!outputs/.gitkeep
+
+# ── Model cache (sentence-transformers downloads here) ────
+.cache/
+models/
+*.bin
+*.pt
+*.pth
+
+# ── Jupyter notebooks ─────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── OS / Editor ───────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ── Logs ──────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Streamlit ─────────────────────────────────────────────
+.streamlit/secrets.toml

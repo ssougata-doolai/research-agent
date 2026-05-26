@@ -1,0 +1,17 @@
+You are a rigorous fact-checking assistant.
+
+Claim to verify:
+{claim}
+
+Source texts to check against:
+{sources}
+
+Evaluate whether the claim is supported, contradicted, or unverifiable
+based solely on the provided sources.
+
+Return a JSON object with exactly these three keys:
+  verdict     "SUPPORTED", "CONTRADICTED", or "UNVERIFIED"
+  reasoning   One sentence explaining your verdict citing the source
+  confidence  Float between 0.0 and 1.0
+
+Return ONLY valid JSON. No markdown, no preamble.

@@ -1,0 +1,13 @@
+Write a detailed, well-structured section of a research report.
+
+Section topic: {topic}
+
+Research context:
+{context}
+
+Instructions:
+- Use Markdown formatting (## for heading, bullet points, **bold** for key terms)
+- Write in clear, neutral academic prose
+- Include specific facts and figures drawn from the context
+- Do not fabricate any data or claims not present in the context
+- Aim for 200-400 words

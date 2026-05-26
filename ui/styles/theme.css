@@ -1,0 +1,11 @@
+/* Research Agent — Streamlit theme overrides */
+
+section[data-testid="stSidebar"] {
+    min-width: 220px;
+}
+
+.stExpander {
+    border-left: 3px solid rgba(128,128,128,0.25);
+    padding-left: 0.4rem;
+    margin-bottom: 4px;
+}
